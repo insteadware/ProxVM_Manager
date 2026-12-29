@@ -1,0 +1,173 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000019 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* AppModel.swift */; };
+		A1000000000000000000001A /* ProxVMManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* ProxVMManagerApp.swift */; };
+		A1000000000000000000001B /* ConnectionSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* ConnectionSettings.swift */; };
+		A1000000000000000000001C /* ProxmoxTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* ProxmoxTask.swift */; };
+		A1000000000000000000001D /* VMAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* VMAction.swift */; };
+		A1000000000000000000001E /* VirtualMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006 /* VirtualMachine.swift */; };
+		A1000000000000000000001F /* FormEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* FormEncoder.swift */; };
+		A10000000000000000000020 /* ProxmoxAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000008 /* ProxmoxAPIClient.swift */; };
+		A10000000000000000000021 /* ProxmoxAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* ProxmoxAPIError.swift */; };
+		A10000000000000000000022 /* ProxmoxEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000A /* ProxmoxEndpoint.swift */; };
+		A10000000000000000000023 /* ServerTrustDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B /* ServerTrustDelegate.swift */; };
+		A10000000000000000000024 /* ConnectionPreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000C /* ConnectionPreferencesStore.swift */; };
+		A10000000000000000000025 /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D /* ConnectionView.swift */; };
+		A10000000000000000000026 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000E /* InventoryView.swift */; };
+		A10000000000000000000027 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F /* RootView.swift */; };
+		A10000000000000000000028 /* SecuritySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000010 /* SecuritySettingsView.swift */; };
+		A10000000000000000000029 /* TrustCertificateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* TrustCertificateView.swift */; };
+		A1000000000000000000002A /* VMDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* VMDetailView.swift */; };
+		A1000000000000000000002B /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* AppModelTests.swift */; };
+		A1000000000000000000002C /* ConnectionPreferencesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* ConnectionPreferencesStoreTests.swift */; };
+		A1000000000000000000002D /* ConnectionValidationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* ConnectionValidationTests.swift */; };
+		A1000000000000000000002E /* FormEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016 /* FormEncoderTests.swift */; };
+		A1000000000000000000002F /* ProxmoxAPIClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* ProxmoxAPIClientTests.swift */; };
+		A10000000000000000000030 /* VirtualMachineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* VirtualMachineTests.swift */; };
+		A1000000000000000000005D /* SSHConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000056 /* SSHConnection.swift */; };
+		A1000000000000000000005E /* TerminalHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000057 /* TerminalHandoff.swift */; };
+		A1000000000000000000005F /* GuestNetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000058 /* GuestNetworkModels.swift */; };
+		A10000000000000000000060 /* SSHConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000059 /* SSHConnectionView.swift */; };
+		A10000000000000000000061 /* SSHConnectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000005A /* SSHConnectionTests.swift */; };
+		A10000000000000000000062 /* ServerTrustDelegateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000005B /* ServerTrustDelegateTests.swift */; };
+		A10000000000000000000063 /* SSHAppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000005C /* SSHAppModelTests.swift */; };
+		A10000000000000000000032 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* Assets.xcassets */; };
+		A10000000000000000000120 /* HTTPTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000100 /* HTTPTransport.swift */; };
+		A10000000000000000000121 /* CertificatePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000101 /* CertificatePolicy.swift */; };
+		A10000000000000000000122 /* TerminalOpening.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000102 /* TerminalOpening.swift */; };
+		A10000000000000000000123 /* SessionEndMonitoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000103 /* SessionEndMonitoring.swift */; };
+		A10000000000000000000124 /* URLSessionTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000104 /* URLSessionTransport.swift */; };
+		A10000000000000000000125 /* MacSessionEndMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000105 /* MacSessionEndMonitor.swift */; };
+		A10000000000000000000126 /* AppModel+macOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000106 /* AppModel+macOS.swift */; };
+		A10000000000000000000127 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000107 /* TestSupport.swift */; };
+		A10000000000000000000128 /* URLSessionTransportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000108 /* URLSessionTransportTests.swift */; };
+		A10000000000000000000129 /* HostResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000109 /* HostResources.swift */; };
+		A1000000000000000000012A /* HostUsageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000010A /* HostUsageView.swift */; };
+		A1000000000000000000012B /* HostResourcesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000010B /* HostResourcesTests.swift */; };
+		A10000000000000000000151 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000150 /* AppPreferences.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000000000000000000054 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000053 /* Project object */; proxyType = 1; remoteGlobalIDString = A10000000000000000000042; remoteInfo = ProxVMManager; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* ProxVMManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxVMManagerApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* ConnectionSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionSettings.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* ProxmoxTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxmoxTask.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* VMAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMAction.swift; sourceTree = "<group>"; };
+		A10000000000000000000006 /* VirtualMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualMachine.swift; sourceTree = "<group>"; };
+		A10000000000000000000007 /* FormEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormEncoder.swift; sourceTree = "<group>"; };
+		A10000000000000000000008 /* ProxmoxAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxmoxAPIClient.swift; sourceTree = "<group>"; };
+		A10000000000000000000009 /* ProxmoxAPIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxmoxAPIError.swift; sourceTree = "<group>"; };
+		A1000000000000000000000A /* ProxmoxEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxmoxEndpoint.swift; sourceTree = "<group>"; };
+		A1000000000000000000000B /* ServerTrustDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerTrustDelegate.swift; sourceTree = "<group>"; };
+		A1000000000000000000000C /* ConnectionPreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionPreferencesStore.swift; sourceTree = "<group>"; };
+		A1000000000000000000000D /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		A1000000000000000000000E /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		A1000000000000000000000F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A10000000000000000000010 /* SecuritySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecuritySettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000011 /* TrustCertificateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrustCertificateView.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* VMDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMDetailView.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000014 /* ConnectionPreferencesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionPreferencesStoreTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000015 /* ConnectionValidationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionValidationTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000016 /* FormEncoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormEncoderTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000017 /* ProxmoxAPIClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxmoxAPIClientTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000018 /* VirtualMachineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualMachineTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000056 /* SSHConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConnection.swift; sourceTree = "<group>"; };
+		A10000000000000000000057 /* TerminalHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalHandoff.swift; sourceTree = "<group>"; };
+		A10000000000000000000058 /* GuestNetworkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuestNetworkModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000059 /* SSHConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConnectionView.swift; sourceTree = "<group>"; };
+		A1000000000000000000005A /* SSHConnectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConnectionTests.swift; sourceTree = "<group>"; };
+		A1000000000000000000005B /* ServerTrustDelegateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerTrustDelegateTests.swift; sourceTree = "<group>"; };
+		A1000000000000000000005C /* SSHAppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHAppModelTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000031 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000033 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000034 /* ProxVMManager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ProxVMManager.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000035 /* ProxVM Manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ProxVM Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000036 /* ProxVMManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProxVMManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000100 /* HTTPTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPTransport.swift; sourceTree = "<group>"; };
+		A10000000000000000000101 /* CertificatePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificatePolicy.swift; sourceTree = "<group>"; };
+		A10000000000000000000102 /* TerminalOpening.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalOpening.swift; sourceTree = "<group>"; };
+		A10000000000000000000103 /* SessionEndMonitoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionEndMonitoring.swift; sourceTree = "<group>"; };
+		A10000000000000000000104 /* URLSessionTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSessionTransport.swift; sourceTree = "<group>"; };
+		A10000000000000000000105 /* MacSessionEndMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSessionEndMonitor.swift; sourceTree = "<group>"; };
+		A10000000000000000000106 /* AppModel+macOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+macOS.swift"; sourceTree = "<group>"; };
+		A10000000000000000000107 /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		A10000000000000000000108 /* URLSessionTransportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSessionTransportTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000109 /* HostResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostResources.swift; sourceTree = "<group>"; };
+		A1000000000000000000010A /* HostUsageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostUsageView.swift; sourceTree = "<group>"; };
+		A1000000000000000000010B /* HostResourcesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostResourcesTests.swift; sourceTree = "<group>"; };
+		A10000000000000000000150 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section (App) */
+		A10000000000000000000045 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+
+		A10000000000000000000048 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000037 = {isa = PBXGroup; children = (A10000000000000000000039 /* Sources */, A1000000000000000000003A /* Resources */, A1000000000000000000003B /* Config */, A1000000000000000000003C /* Tests */, A10000000000000000000038 /* Products */, ); sourceTree = "<group>"; };
+		A10000000000000000000038 /* Products */ = {isa = PBXGroup; children = (A10000000000000000000035 /* ProxVM Manager.app */, A10000000000000000000036 /* ProxVMManagerTests.xctest */, ); name = Products; sourceTree = "<group>"; };
+		A10000000000000000000039 /* Sources */ = {isa = PBXGroup; children = (A10000000000000000000140 /* macOS */, A1000000000000000000003D /* App */, A1000000000000000000003E /* Models */, A1000000000000000000003F /* Networking */, A10000000000000000000040 /* Persistence */, A10000000000000000000041 /* Views */, ); path = Sources; sourceTree = "<group>"; };
+		A1000000000000000000003D /* App */ = {isa = PBXGroup; children = (A10000000000000000000103 /* SessionEndMonitoring.swift */, A10000000000000000000001 /* AppModel.swift */, A10000000000000000000002 /* ProxVMManagerApp.swift */, ); path = App; sourceTree = "<group>"; };
+		A1000000000000000000003E /* Models */ = {isa = PBXGroup; children = (A10000000000000000000109 /* HostResources.swift */, A10000000000000000000003 /* ConnectionSettings.swift */, A10000000000000000000004 /* ProxmoxTask.swift */, A10000000000000000000005 /* VMAction.swift */, A10000000000000000000006 /* VirtualMachine.swift */, A10000000000000000000056 /* SSHConnection.swift */, ); path = Models; sourceTree = "<group>"; };
+		A1000000000000000000003F /* Networking */ = {isa = PBXGroup; children = (A10000000000000000000100 /* HTTPTransport.swift */, A10000000000000000000101 /* CertificatePolicy.swift */, A10000000000000000000102 /* TerminalOpening.swift */, A10000000000000000000007 /* FormEncoder.swift */, A10000000000000000000008 /* ProxmoxAPIClient.swift */, A10000000000000000000009 /* ProxmoxAPIError.swift */, A1000000000000000000000A /* ProxmoxEndpoint.swift */, A10000000000000000000058 /* GuestNetworkModels.swift */, ); path = Networking; sourceTree = "<group>"; };
+		A10000000000000000000040 /* Persistence */ = {isa = PBXGroup; children = (A1000000000000000000000C /* ConnectionPreferencesStore.swift */, ); path = Persistence; sourceTree = "<group>"; };
+		A10000000000000000000041 /* Views */ = {isa = PBXGroup; children = (A1000000000000000000010A /* HostUsageView.swift */, A1000000000000000000000D /* ConnectionView.swift */, A1000000000000000000000E /* InventoryView.swift */, A1000000000000000000000F /* RootView.swift */, A10000000000000000000010 /* SecuritySettingsView.swift */, A10000000000000000000011 /* TrustCertificateView.swift */, A10000000000000000000059 /* SSHConnectionView.swift */, A10000000000000000000012 /* VMDetailView.swift */, ); path = Views; sourceTree = "<group>"; };
+		A1000000000000000000003A /* Resources */ = {isa = PBXGroup; children = (A10000000000000000000031 /* Assets.xcassets */, ); path = Resources; sourceTree = "<group>"; };
+		A1000000000000000000003B /* Config */ = {isa = PBXGroup; children = (A10000000000000000000033 /* Info.plist */, A10000000000000000000034 /* ProxVMManager.entitlements */, ); path = Config; sourceTree = "<group>"; };
+		A1000000000000000000003C /* Tests */ = {isa = PBXGroup; children = (A1000000000000000000010B /* HostResourcesTests.swift */, A10000000000000000000107 /* TestSupport.swift */, A10000000000000000000141 /* macOS */, A10000000000000000000013 /* AppModelTests.swift */, A10000000000000000000014 /* ConnectionPreferencesStoreTests.swift */, A10000000000000000000015 /* ConnectionValidationTests.swift */, A10000000000000000000016 /* FormEncoderTests.swift */, A10000000000000000000017 /* ProxmoxAPIClientTests.swift */, A10000000000000000000018 /* VirtualMachineTests.swift */, A1000000000000000000005A /* SSHConnectionTests.swift */, A1000000000000000000005C /* SSHAppModelTests.swift */, ); path = Tests; sourceTree = "<group>"; };
+		A10000000000000000000140 /* macOS */ = {isa = PBXGroup; children = (A10000000000000000000150 /* AppPreferences.swift */, A1000000000000000000000B /* ServerTrustDelegate.swift */, A10000000000000000000057 /* TerminalHandoff.swift */, A10000000000000000000104 /* URLSessionTransport.swift */, A10000000000000000000105 /* MacSessionEndMonitor.swift */, A10000000000000000000106 /* AppModel+macOS.swift */, ); path = macOS; sourceTree = "<group>"; };
+		A10000000000000000000141 /* macOS */ = {isa = PBXGroup; children = (A1000000000000000000005B /* ServerTrustDelegateTests.swift */, A10000000000000000000108 /* URLSessionTransportTests.swift */, ); path = macOS; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000042 /* ProxVMManager */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000004A; buildPhases = (A10000000000000000000044 /* Sources */, A10000000000000000000045 /* Frameworks */, A10000000000000000000046 /* Resources */, ); buildRules = (); dependencies = (); name = ProxVMManager; productName = ProxVMManager; productReference = A10000000000000000000035 /* ProxVM Manager.app */; productType = "com.apple.product-type.application"; };
+		A10000000000000000000043 /* ProxVMManagerTests */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000004B; buildPhases = (A10000000000000000000047 /* Sources */, A10000000000000000000048 /* Frameworks */, A10000000000000000000049 /* Resources */, ); buildRules = (); dependencies = (A10000000000000000000055 /* PBXTargetDependency */, ); name = ProxVMManagerTests; productName = ProxVMManagerTests; productReference = A10000000000000000000036 /* ProxVMManagerTests.xctest */; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000053 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {A10000000000000000000042 = {CreatedOnToolsVersion = 16.0; }; A10000000000000000000043 = {CreatedOnToolsVersion = 16.0; TestTargetID = A10000000000000000000042; }; }; }; buildConfigurationList = A1000000000000000000004C; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = A10000000000000000000037; productRefGroup = A10000000000000000000038 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000042 /* ProxVMManager */, A10000000000000000000043 /* ProxVMManagerTests */, ); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000046 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000032 /* Assets.xcassets in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000049 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000044 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000151 /* AppPreferences.swift in Sources */, A1000000000000000000012A /* HostUsageView.swift in Sources */, A10000000000000000000129 /* HostResources.swift in Sources */, A10000000000000000000120 /* HTTPTransport.swift in Sources */, A10000000000000000000121 /* CertificatePolicy.swift in Sources */, A10000000000000000000122 /* TerminalOpening.swift in Sources */, A10000000000000000000123 /* SessionEndMonitoring.swift in Sources */, A10000000000000000000124 /* URLSessionTransport.swift in Sources */, A10000000000000000000125 /* MacSessionEndMonitor.swift in Sources */, A10000000000000000000126 /* AppModel+macOS.swift in Sources */, A10000000000000000000019 /* AppModel.swift in Sources */, A1000000000000000000001A /* ProxVMManagerApp.swift in Sources */, A1000000000000000000001B /* ConnectionSettings.swift in Sources */, A1000000000000000000001C /* ProxmoxTask.swift in Sources */, A1000000000000000000001D /* VMAction.swift in Sources */, A1000000000000000000001E /* VirtualMachine.swift in Sources */, A1000000000000000000005D /* SSHConnection.swift in Sources */, A1000000000000000000001F /* FormEncoder.swift in Sources */, A10000000000000000000020 /* ProxmoxAPIClient.swift in Sources */, A10000000000000000000021 /* ProxmoxAPIError.swift in Sources */, A10000000000000000000022 /* ProxmoxEndpoint.swift in Sources */, A10000000000000000000023 /* ServerTrustDelegate.swift in Sources */, A1000000000000000000005E /* TerminalHandoff.swift in Sources */, A1000000000000000000005F /* GuestNetworkModels.swift in Sources */, A10000000000000000000024 /* ConnectionPreferencesStore.swift in Sources */, A10000000000000000000025 /* ConnectionView.swift in Sources */, A10000000000000000000026 /* InventoryView.swift in Sources */, A10000000000000000000027 /* RootView.swift in Sources */, A10000000000000000000028 /* SecuritySettingsView.swift in Sources */, A10000000000000000000029 /* TrustCertificateView.swift in Sources */, A10000000000000000000060 /* SSHConnectionView.swift in Sources */, A1000000000000000000002A /* VMDetailView.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000047 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000012B /* HostResourcesTests.swift in Sources */, A10000000000000000000127 /* TestSupport.swift in Sources */, A10000000000000000000128 /* URLSessionTransportTests.swift in Sources */, A1000000000000000000002B /* AppModelTests.swift in Sources */, A1000000000000000000002C /* ConnectionPreferencesStoreTests.swift in Sources */, A1000000000000000000002D /* ConnectionValidationTests.swift in Sources */, A1000000000000000000002E /* FormEncoderTests.swift in Sources */, A1000000000000000000002F /* ProxmoxAPIClientTests.swift in Sources */, A10000000000000000000030 /* VirtualMachineTests.swift in Sources */, A10000000000000000000061 /* SSHConnectionTests.swift in Sources */, A10000000000000000000062 /* ServerTrustDelegateTests.swift in Sources */, A10000000000000000000063 /* SSHAppModelTests.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000000000000000000055 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A10000000000000000000042 /* ProxVMManager */; targetProxy = A10000000000000000000054 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000051 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CLANG_ANALYZER_NONNULL = YES; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_UNREACHABLE_CODE = YES; COPY_PHASE_STRIP = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_TESTABILITY = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR; GCC_WARN_UNDECLARED_SELECTOR = YES; GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE; GCC_WARN_UNUSED_FUNCTION = YES; GCC_WARN_UNUSED_VARIABLE = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; MTL_FAST_MATH = YES; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0;}; name = Debug; };
+		A10000000000000000000052 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CLANG_ANALYZER_NONNULL = YES; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; CLANG_WARN_UNREACHABLE_CODE = YES; COPY_PHASE_STRIP = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR; GCC_WARN_UNDECLARED_SELECTOR = YES; GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE; GCC_WARN_UNUSED_FUNCTION = YES; GCC_WARN_UNUSED_VARIABLE = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; MTL_ENABLE_DEBUG_INFO = NO; MTL_FAST_MATH = YES; DEAD_CODE_STRIPPING = YES; SDKROOT = macosx; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 5.0;}; name = Release; };
+		A1000000000000000000004D /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_ENTITLEMENTS = Config/ProxVMManager.entitlements; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 4; ENABLE_APP_SANDBOX = YES; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Config/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.insteadware.proxvmmanager; PRODUCT_MODULE_NAME = ProxVMManager; PRODUCT_NAME = "ProxVM Manager"; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf;}; name = Debug; };
+		A1000000000000000000004E /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_ENTITLEMENTS = Config/ProxVMManager.entitlements; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 4; ENABLE_APP_SANDBOX = YES; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Config/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.insteadware.proxvmmanager; PRODUCT_MODULE_NAME = ProxVMManager; PRODUCT_NAME = "ProxVM Manager"; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; VALIDATE_PRODUCT = YES;}; name = Release; };
+		A1000000000000000000004F /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@loader_path/../Frameworks", ); MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.insteadware.proxvmmanager.tests; PRODUCT_NAME = ProxVMManagerTests; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProxVM Manager.app/Contents/MacOS/ProxVM Manager";}; name = Debug; };
+		A10000000000000000000050 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@loader_path/../Frameworks", ); MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.insteadware.proxvmmanager.tests; PRODUCT_NAME = ProxVMManagerTests; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProxVM Manager.app/Contents/MacOS/ProxVM Manager";}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000000000000000000004C /* Build configuration list for PBXProject "ProxVMManager" */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000051 /* Debug */, A10000000000000000000052 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000004A /* Build configuration list for PBXNativeTarget "ProxVMManager" */ = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000004D /* Debug */, A1000000000000000000004E /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000004B /* Build configuration list for PBXNativeTarget "ProxVMManagerTests" */ = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000004F /* Debug */, A10000000000000000000050 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000053 /* Project object */;
+}

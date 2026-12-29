@@ -1,0 +1,4 @@
+module CLinuxDesktop [system] {
+    header "shim.h"
+    export *
+}
